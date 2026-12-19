@@ -1,0 +1,13 @@
+{
+  "description": "Subdomain woohoo",
+  "owner": {
+    "username": "Nikityyy",
+    "email": "hello@nikitaberger.com"
+  },
+  "records": {
+    "URL": "https://nikitaberger.com"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
